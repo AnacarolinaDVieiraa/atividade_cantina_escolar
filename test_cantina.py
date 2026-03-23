@@ -12,3 +12,5 @@ def test_validar_pedido_quantidade():
 def test_validar_pedido_valorunitario():
     assert validar_pedido("Suco", 0, 4.0) == "Pedido inválido"
 
+def test_calcular():
+    assert calcular_total(2, 10) == 20
